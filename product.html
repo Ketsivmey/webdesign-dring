@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="https://static.vecteezy.com/system/resources/previews/055/762/631/non_2x/a-drink-with-a-straw-and-a-straw-logo-vector.jpg" alt=""></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="" id="cart-link">Cart(<samp id="cart-count">0</samp>)</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="product-section">
+
+        <h1>Our Product</h1>
+        <div class="filter-bar">
+            <input type="text" id="search-box" placeholder="Search Product...">
+            <select id="sort-products">
+          <option value="default">Sort By</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+        </div>
+    </section>
+    <main>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1607805503384-JJ3210K33C5KFY4JXPY0/Genmaicha.jpg" alt="product">
+                <h2>Matcha-Milk-Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1621283794837-HNTHV8UAYFHDWOZX45A3/Strawberry+matcha+latte.jpg" alt="product">
+                <h2>Green Tea Yakult</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1613587271190-2CV255N8076SA12YJTBT/bobarun-07772.jpg" alt="product">
+                <h2>Coffee</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://media.istockphoto.com/id/1444027658/photo/boba-brown-sugar-milk-tea-with-white-background.jpg?s=612x612&w=0&k=20&c=92sZWKM8pmCaXR1RdBJrRDc4EYgnyQsaHkNu2JMYmbY=" alt="product">
+                <h2>Brown Surgar</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://thumbs.dreamstime.com/b/isolated-front-view-thai-iced-lemon-tea-lime-plastic-cup-cap-studio-shot-138839537.jpg" alt="product">
+                <h2>Lemon tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://sharetea.my/wp-content/uploads/2019/11/classic-pearl-milk-tea.jpg" alt="product">
+                <h2>classic-pearl-milk-tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://www.shutterstock.com/image-photo/special-menu-latte-ice-coffee-600nw-2545179227.jpg" alt="product">
+                <h2>Ice latte</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="https://www.ismart9.com/cdn/shop/products/Passion_with_milk.jpg?v=1579813577" alt="product">
+                <h2>Passion Milk</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://www.dunkindonuts.com/content/dam/dd/img/menu-redesign-v2/570x570/iced-matcha-latte.png" alt="product">
+                <h2>Iced Matcha Latte</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1621283708376-QNMQ18HXRUVU5GOFBVC1/bobarun+april-06921.jpg" alt="product">
+                <h2>Blueberry Matcha Latte</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1621284618819-UW29SHY6PSBGD9W20ZM3/bobarun+april-06918.jpg" alt="product">
+                <h2>Cafe Latte</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1607759407655-E9KKTWQWB5FRVSKAFN8M/Fresh+strawberry+milk.jpg?format=500w" alt="product">
+                <h2>Korean Strawberry Milk</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4FZprA45Gc--WPIesq8OgMmwwu-93TJakXT7QX8Gg3FyFRNeIIXYGg_YcJ80Gteosz0k&usqp=CAU" alt="product">
+                <h2>Hojicha</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5ea5a306cd6b8314fa699461/1613588123135-BAY60TMWJ3PVYAVPVNNE/bobarun-07755.jpg?format=500w" alt="product">
+                <h2>Dalgona Match</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxOadJlChDO1nOdVbN7QV6GJnqsVevU9JmQA&s" alt="product">
+                <h2>Mango Matcha</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="https://gong-cha.ca/wp-content/uploads/2020/06/Mango-Kenten-Jelly-Latte.png.webp" alt="product">
+                <h2>Mango Kenten Jelly Latte</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://gongcha.com.vn/wp-content/uploads/2018/08/Strawberry-Earl-grey-latte.png" alt="product">
+                <h2>Latte Series Archives</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://gongcha.com.vn/wp-content/uploads/2018/01/Tr%C3%A0-s%E1%BB%AFa-Khoai-m%C3%B4n-2.png" alt="product">
+                <h2>Taro Milk Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://gongcha.com.vn/wp-content/uploads/2018/02/Tr%C3%A0-s%E1%BB%AFa-Chocolate-2.png" alt="product">
+                <h2>Chocolate Milk Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx1dG8slkvWuis0FSQaLJyQKN82FmiqCL3LlijO-iWV8es7wbH0fhGWCGJyMKJ7zlOE4Y&usqp=CAU" alt="product">
+                <h2>Salted Caramel Chocolate</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+                 <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHNK1qyc-_qTe5lzjE2H3lqyQTUrkjNAc1OP5fdPUwS0LV-ycjvNp08b56WzXHrFOwEHk&usqp=CAU" alt="product">
+                <h2>Mint Chocolate Milk Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+             <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAamu6fXH7uqbUhOEXG6Z81C80T0bgVLVe9BlJubzhw34MybpvowHDESfO2zVp7yHZYI&usqp=CAU" alt="product">
+                <h2>Milk Foam Green Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+              <div class="product-card">
+                <img src="https://gongcha.com.vn/wp-content/uploads/2018/10/Hinh-Web-OKINAWA-TR%C3%80-S%E1%BB%AEA.png" alt="product">
+                <h2>Okinawa Milk Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="https://imagecdn.dpon.gift/images/merchandises/%ED%83%80%EB%A1%9C%EB%B0%80%ED%81%AC%ED%8B%B0%ED%8E%84-L.jpg" alt="product">
+                <h2>Taro Milk Tea</h2>
+                <p>$10.00</p>
+                <button class="add-card">Buy</button>
+            </div>
+            
+        </div>
+    </main>
+    <footer>
+      <p>&copy; 2025 MyShop. All rights reserved.</p>
+    </footer>
+    <div id="cart-sidebar" class="cart-sidebar hidden">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: $<samp id="cart-total">0.00</samp></p>
+        <button id="close-cart">Close</button>
+    </div>
+</body>
+</html>
+<script src="index.js"></script>
